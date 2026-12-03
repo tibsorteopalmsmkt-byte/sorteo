@@ -113,9 +113,11 @@ const WeekHub: React.FC<{
                   }}
                 >
                   <p
-                    className={`m-0 font-urbanist text-[44px] font-black leading-[53px] text-white [text-shadow:0px_2px_8px_rgba(0,0,0,0.7)] ${
-                      prize.titleWidth ? "" : "whitespace-nowrap"
-                    }`}
+                    className={`m-0 font-urbanist font-black text-white [text-shadow:0px_2px_8px_rgba(0,0,0,0.7)] ${
+                      week === 2 && prize.id === "final"
+                        ? "text-[32px] leading-[39px]"
+                        : "text-[44px] leading-[53px]"
+                    } ${prize.titleWidth ? "" : "whitespace-nowrap"}`}
                   >
                     {prize.title}
                   </p>

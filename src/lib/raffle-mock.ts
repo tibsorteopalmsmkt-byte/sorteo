@@ -21,7 +21,7 @@ const PRINCIPAL_PRIZES: Array<{ id: string; name: string; winnersCount: number }
   },
   {
     id: "d4e5f6a7-b8c9-0123-4567-89abcdef0123",
-    name: "Galaxy Tab S11 Ultra",
+    name: "Samsung Galaxy S26 Ultra",
     winnersCount: 1,
   },
   {

@@ -52,7 +52,7 @@ const weeks: WeekCard[] = [
   {
     week: 2,
     label: "SEMANA 2",
-    title: "Galaxy Tab S11 Ultra",
+    title: "Samsung Galaxy S26 Ultra",
     subtitle: "256GB",
     frame: regaloS2,
     prize: regaloS2Premio,

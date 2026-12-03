@@ -97,17 +97,17 @@ export const weeks: Record<WeekNumber, WeekConfig> = {
   2: {
     week: 2,
     label: "SEMANA 2",
-    finalCountdownTitle: "Galaxy Tab S11 Ultra",
+    finalCountdownTitle: "Samsung Galaxy S26 Ultra",
     finalCountdownDetail: "1 ganador",
     finalImage: regaloS2,
-    finalPrizeLabel: "Galaxy Tab S11 Ultra",
+    finalPrizeLabel: "Samsung Galaxy S26 Ultra",
     prizes: [
       fiftyPrize,
       hundredPrize,
       finalPrize({
         image: regaloS2,
         badge: "1 GANADOR",
-        title: "Galaxy Tab S11 Ultra",
+        title: "Samsung Galaxy S26 Ultra",
         titleWidth: 240,
         buttonTop: 681,
       }),
